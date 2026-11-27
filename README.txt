@@ -1,0 +1,1 @@
+High Dream Aviation & Consultancy website. Updated as requested: navbar is not sticky; supplied full logo is transparent and used in navbar and footer; contact information card is shorter than the form. Enquiry form opens WhatsApp to +8801968958625.
